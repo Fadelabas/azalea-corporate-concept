@@ -33,7 +33,8 @@ export function Header() {
   const closeTimer = useRef<number | undefined>(undefined)
 
   const { scrollY } = useScroll()
-  const top = useTransform(scrollY, [0, NOTICE_H], [NOTICE_H, 0], { clamp: true })
+  // Slides up over the concept notice as the page scrolls; a transform, so it costs no layout.
+  const offset = useTransform(scrollY, [0, NOTICE_H], [NOTICE_H, 0], { clamp: true })
 
   useMotionValueEvent(scrollY, 'change', (y) => {
     const prev = scrollY.getPrevious() ?? 0
@@ -84,12 +85,12 @@ export function Header() {
 
   return (
     <>
+      <motion.div style={{ y: offset }} className="fixed inset-x-0 top-0 z-50">
       <motion.header
-        style={{ top }}
         animate={{ y: hidden ? '-110%' : '0%' }}
         transition={{ duration: 0.45, ease: EASE }}
         className={cn(
-          'fixed inset-x-0 z-50 transition-[background-color,box-shadow,backdrop-filter] duration-500',
+          'relative transition-[background-color,box-shadow,backdrop-filter] duration-500',
           solid ? 'bg-paper/92 shadow-[0_1px_0_var(--color-line)] backdrop-blur-xl' : 'bg-transparent',
         )}
         onMouseLeave={scheduleClose}
@@ -256,6 +257,7 @@ export function Header() {
           )}
         </AnimatePresence>
       </motion.header>
+      </motion.div>
 
       <MobileMenu open={mobileOpen} onClose={() => setMobileOpen(false)} />
     </>

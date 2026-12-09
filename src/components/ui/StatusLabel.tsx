@@ -35,7 +35,7 @@ export function StatusLabel({
         className={cn(
           'inline-flex shrink-0 items-center gap-1.5 rounded-full border px-2.5 py-1 font-semibold tracking-wide uppercase rtl:tracking-normal',
           tone === 'dark'
-            ? 'border-white/30 bg-navy-950/45 text-white backdrop-blur-sm'
+            ? 'border-white/30 bg-navy-950/80 text-white'
             : 'border-gold-deep/40 bg-gold-soft text-navy',
         )}
       >

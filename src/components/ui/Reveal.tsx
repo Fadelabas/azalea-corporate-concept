@@ -1,5 +1,5 @@
 import { motion, useReducedMotion, useScroll, useTransform, type HTMLMotionProps } from 'motion/react'
-import { useRef, type ElementType, type ReactNode } from 'react'
+import { useRef, useState, type ElementType, type ReactNode } from 'react'
 import { EASE, inView } from '@/lib/motion'
 import { cn } from '@/lib/cn'
 
@@ -81,13 +81,26 @@ export function RevealText({
 
 /** Image wrapper that drifts slowly against the scroll. Disabled for reduced motion. */
 export function Parallax({ children, amount = 60, className }: { children: ReactNode; amount?: number; className?: string }) {
-  const ref = useRef<HTMLDivElement>(null)
   const reduce = useReducedMotion()
+  // Scroll-linked motion only on wide, fine-pointer screens: on phones it costs layout work for little effect.
+  const [live] = useState(() => typeof window !== 'undefined' && window.matchMedia('(min-width: 768px) and (pointer: fine)').matches)
+  if (reduce || !live) {
+    return (
+      <div className={positioned(className)}>
+        <div className="absolute inset-0">{children}</div>
+      </div>
+    )
+  }
+  return <ParallaxLive amount={amount} className={className}>{children}</ParallaxLive>
+}
+
+function ParallaxLive({ children, amount, className }: { children: ReactNode; amount: number; className?: string }) {
+  const ref = useRef<HTMLDivElement>(null)
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] })
   const y = useTransform(scrollYProgress, [0, 1], [-amount, amount])
   return (
     <div ref={ref} className={positioned(className)}>
-      <motion.div style={{ top: -amount, bottom: -amount, ...(reduce ? {} : { y }) }} className="absolute inset-x-0">
+      <motion.div style={{ top: -amount, bottom: -amount, y }} className="absolute inset-x-0">
         {children}
       </motion.div>
     </div>

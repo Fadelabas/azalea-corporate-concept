@@ -35,7 +35,7 @@ export function Footer() {
               <ArrowUpRight aria-hidden className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5 rtl:-scale-x-100" />
               <span className="sr-only">{t.opensInNewTab}</span>
             </a>
-            <span className="text-xs text-white/45" dir="ltr">azaleaonline.com</span>
+            <span className="text-xs text-white/60" dir="ltr">azaleaonline.com</span>
           </div>
         </div>
 
@@ -84,7 +84,7 @@ export function Footer() {
                     <MapPin aria-hidden className="mt-0.5 size-4 shrink-0 text-gold" strokeWidth={1.6} />
                     <span>
                       {r.name}
-                      {r.name !== r.area && <span className="text-white/45"> — {r.area}</span>}
+                      {r.name !== r.area && <span className="text-white/60"> — {r.area}</span>}
                       <span className="sr-only"> {t.getDirections} {t.opensInNewTab}</span>
                     </span>
                   </a>

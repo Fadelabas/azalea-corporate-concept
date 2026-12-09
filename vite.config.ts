@@ -10,6 +10,20 @@ const ROOT = dirname(fileURLToPath(import.meta.url))
 /** GitHub Pages project path. Override with VITE_BASE=/ for a root-domain deploy. */
 const PAGES_BASE = process.env.VITE_BASE ?? '/azalea-corporate-concept/'
 
+/** Photographic hero of each route (must match the page's <PageHero image>), preloaded in its HTML entry. */
+const ROUTE_HEROES: Record<string, string> = {
+  about: 'hero-about',
+  'about/our-story': 'hero-story',
+  'about/vision-mission-values': 'experience',
+  showrooms: 'hero-showrooms',
+  collections: 'hero-collections',
+  services: 'delivery-service',
+  business: 'business-partnerships',
+  careers: 'hero-careers',
+  news: 'news-1',
+  contact: 'customer-service',
+}
+
 const STATIC_ROUTES = [
   'about',
   'about/our-story',
@@ -52,10 +66,21 @@ function staticRouteEntries(): Plugin {
         ...slugsFrom('src/content/collections.ts').map((s) => `collections/${s}`),
         ...slugsFrom('src/content/careers.ts').map((s) => `careers/${s}`),
       ]
+      const manifest = JSON.parse(readFileSync(resolve(ROOT, 'src/content/image-manifest.json'), 'utf8')) as Record<string, { widths: number[] }>
+      const base = PAGES_BASE.endsWith('/') ? PAGES_BASE : `${PAGES_BASE}/`
+      const preload = (name: string) => {
+        const entry = manifest[name]
+        if (!entry) return ''
+        const set = entry.widths.map((w) => `${base}images/r/${name}-${w}.webp ${w}w`).join(', ')
+        return `<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="${set}" imagesizes="100vw" />`
+      }
       for (const route of routes) {
         const dir = resolve(dist, route)
         mkdirSync(dir, { recursive: true })
-        writeFileSync(resolve(dir, 'index.html'), inner)
+        // Collection detail heroes use the collection's own image, named after its slug.
+        const hero = ROUTE_HEROES[route] ?? (route.startsWith('collections/') ? route.slice('collections/'.length) : '')
+        const tag = hero ? preload(hero) : ''
+        writeFileSync(resolve(dir, 'index.html'), tag ? inner.replace('</title>', `</title>\n    ${tag}`) : inner)
       }
       writeFileSync(resolve(dist, '404.html'), inner)
       writeFileSync(resolve(dist, '.nojekyll'), '')
