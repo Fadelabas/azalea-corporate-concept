@@ -1,0 +1,42 @@
+{
+  "name": "azalea-corporate-concept",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "images": "node scripts/images.mjs",
+    "predev": "node scripts/images.mjs",
+    "dev": "vite",
+    "typecheck": "tsc -b",
+    "build": "node scripts/images.mjs && tsc -b && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "lint": "oxlint",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@fontsource-variable/manrope": "^5.3.2",
+    "@fontsource/amiri": "^5.3.1",
+    "@fontsource/ibm-plex-sans-arabic": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "lucide-react": "^1.89.0",
+    "motion": "^15.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router": "^7.18.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "oxlint": "^1.94.0",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.0"
+  },
+  "description": "Independent corporate website design concept for AZALEA (Lebanon). Not an official AZALEA website.",
+  "author": "Fadel Abou Hamdan"
+}

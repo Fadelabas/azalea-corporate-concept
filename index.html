@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <!-- Unofficial design concept: keep out of search engines until AZALEA approves it. -->
+    <meta name="robots" content="noindex, nofollow, noarchive" />
+    <meta name="theme-color" content="#14233d" />
+    <title>AZALEA — The Home that Loves you Back · Website Concept</title>
+    <meta name="description" content="Independent corporate website design concept for AZALEA, a home and lifestyle destination in Lebanon. Not an official AZALEA website." />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AZALEA — Website Concept" />
+    <meta property="og:title" content="AZALEA — The Home that Loves you Back" />
+    <meta property="og:description" content="Independent corporate website design concept. Not an official AZALEA website." />
+    <meta property="og:image" content="%BASE_URL%og-image.jpg" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%favicon.svg" />
+    <!-- home-hero-preload:start (kept only in the homepage entry; see vite.config.ts) -->
+    <link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(max-width: 767.98px)" imagesrcset="%BASE_URL%images/r/hero-home-mobile-480.webp 480w, %BASE_URL%images/r/hero-home-mobile-828.webp 828w, %BASE_URL%images/r/hero-home-mobile-1080.webp 1080w" imagesizes="100vw" />
+    <link rel="preload" as="image" type="image/webp" fetchpriority="high" media="(min-width: 768px)" imagesrcset="%BASE_URL%images/r/hero-home-480.webp 480w, %BASE_URL%images/r/hero-home-828.webp 828w, %BASE_URL%images/r/hero-home-1280.webp 1280w, %BASE_URL%images/r/hero-home-1920.webp 1920w, %BASE_URL%images/r/hero-home-2400.webp 2400w" imagesizes="100vw" />
+    <!-- home-hero-preload:end -->
+    <script>
+      // Apply the saved language before first paint to avoid an LTR→RTL flash.
+      try {
+        var q = new URLSearchParams(location.search).get('lang')
+        var l = q === 'ar' || q === 'en' ? q : localStorage.getItem('azalea.lang')
+        if (l === 'ar') { document.documentElement.lang = 'ar'; document.documentElement.dir = 'rtl' }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>This website concept requires JavaScript. Visit the AZALEA online store at https://azaleaonline.com/</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

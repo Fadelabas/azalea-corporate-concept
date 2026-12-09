@@ -1,0 +1,210 @@
+@import 'tailwindcss';
+
+/* ──────────────────────────────────────────────────────────────
+   AZALEA design tokens
+   Brand blue #4072C8 verified from azaleaonline.com; gold from the "A" mark.
+   Blue/gold are accents — most surfaces are paper, white and soft grey.
+   ────────────────────────────────────────────────────────────── */
+@theme {
+  /* Brand */
+  --color-blue: #4072c8;
+  --color-blue-deep: #2c55a0; /* AA text on white */
+  --color-blue-soft: #e8eef9;
+  --color-gold: #ffcb05;
+  --color-gold-deep: #c99a00;
+  --color-gold-soft: #fff6d1;
+  --color-navy: #14233d;
+  --color-navy-950: #0c1628;
+  --color-navy-800: #1d3152;
+
+  /* Neutrals */
+  --color-paper: #fbfaf7; /* warm editorial white */
+  --color-mist: #f5f6f8; /* soft gray */
+  --color-sand: #eeebe4;
+  --color-line: #e3e5ea;
+  --color-ink: #121a2a;
+  --color-slate: #4c5566; /* body text secondary, AA on paper */
+  --color-muted: #6b7384;
+
+  /* Type */
+  --font-display: 'Instrument Serif', 'Amiri', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope Variable', 'IBM Plex Sans Arabic', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  --text-display: clamp(2.625rem, 1.55rem + 5.2vw, 7.25rem);
+  --text-display--line-height: 0.98;
+  --text-h1: clamp(2.125rem, 1.45rem + 3.7vw, 5.25rem);
+  --text-h1--line-height: 1.02;
+  --text-h2: clamp(1.75rem, 1.3rem + 2.5vw, 3.75rem);
+  --text-h2--line-height: 1.06;
+  --text-h3: clamp(1.375rem, 1.2rem + 0.9vw, 2.125rem);
+  --text-h3--line-height: 1.15;
+  --text-lead: clamp(1rem, 0.95rem + 0.3vw, 1.25rem);
+  --text-lead--line-height: 1.6;
+  --text-eyebrow: 0.75rem;
+  --text-eyebrow--line-height: 1;
+
+  /* Motion */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+
+  /* Layout */
+  --container-site: 88rem;
+  --spacing-gutter: clamp(1.25rem, 0.75rem + 2.6vw, 3.5rem);
+  --spacing-section: clamp(3.75rem, 2.4rem + 6.5vw, 10rem);
+  --spacing-header: 4.5rem;
+}
+
+/* Arabic: Amiri for display, IBM Plex Sans Arabic for UI and body. */
+:root[dir='rtl'] {
+  --font-display: 'Amiri', 'Instrument Serif', Georgia, serif;
+  --font-sans: 'IBM Plex Sans Arabic', 'Manrope Variable', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-padding-top: calc(var(--spacing-header) + 1rem);
+  }
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+    overflow-x: clip;
+  }
+  ::selection {
+    background: var(--color-gold);
+    color: var(--color-navy);
+  }
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+  /* Arabic display type needs more air and no negative tracking. */
+  [dir='rtl'] h1,
+  [dir='rtl'] h2,
+  [dir='rtl'] h3,
+  [dir='rtl'] .font-display {
+    letter-spacing: 0;
+    line-height: 1.35;
+    font-weight: 400;
+  }
+  [dir='rtl'] body {
+    line-height: 1.75;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+  .on-dark :focus-visible,
+  :is(.bg-navy, .bg-navy-950) :focus-visible {
+    outline-color: var(--color-gold);
+  }
+  img {
+    max-width: 100%;
+  }
+}
+
+@layer components {
+  .container-site {
+    width: 100%;
+    max-width: var(--container-site);
+    margin-inline: auto;
+    padding-inline: var(--spacing-gutter);
+  }
+  .eyebrow {
+    font-family: var(--font-sans);
+    font-size: var(--text-eyebrow);
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+  }
+  [dir='rtl'] .eyebrow {
+    letter-spacing: 0;
+    font-size: 0.875rem;
+  }
+  .section {
+    padding-block: var(--spacing-section);
+  }
+  /* Thin editorial rule with a gold tick at the start edge. */
+  .rule-gold {
+    position: relative;
+    height: 1px;
+    background: currentColor;
+    opacity: 0.18;
+  }
+  .link-underline {
+    background-image: linear-gradient(currentColor, currentColor);
+    background-size: 0% 1px;
+    background-position: 100% 100%;
+    background-repeat: no-repeat;
+    transition: background-size 0.5s var(--ease-out-expo);
+  }
+  .link-underline:hover,
+  .link-underline:focus-visible {
+    background-size: 100% 1px;
+    background-position: 0% 100%;
+  }
+  [dir='rtl'] .link-underline {
+    background-position: 0% 100%;
+  }
+  [dir='rtl'] .link-underline:hover,
+  [dir='rtl'] .link-underline:focus-visible {
+    background-position: 100% 100%;
+  }
+  .flip-rtl {
+    transform: scaleX(1);
+  }
+  [dir='rtl'] .flip-rtl {
+    transform: scaleX(-1);
+  }
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+@keyframes marquee-rtl {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(50%);
+  }
+}

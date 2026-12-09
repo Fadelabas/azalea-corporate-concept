@@ -1,0 +1,4 @@
+# Independent, unofficial design concept — not for indexing.
+# After AZALEA approves the site, replace with "Allow: /" and remove the robots meta tag in index.html.
+User-agent: *
+Disallow: /

@@ -1,0 +1,297 @@
+{
+  "business-partnerships": {
+    "w": 2400,
+    "h": 1200,
+    "widths": [
+      480,
+      828,
+      1280,
+      1920,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACQAwCdASoYAAwAPu1Ct1apoqakGAEwHYlAFh2MQNC11i5/hwPwAP5oQWdxzhzOajgZL7IbnLDo77EubaV4Wg/AoWDUgxmREi9no8/kXgTAPcdriJKJZ7ASOAA="
+  },
+  "careers-team": {
+    "w": 1600,
+    "h": 1200,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACQBACdASoYABIAPuVepk2pJSOiN/VYASAciWMAuwAPMGC3R/hSQDV5jkqzBGAA/mtW+KLPTwIgiLHo0Gldzr9AodOKZJ9oKvYp3YPYbEuL+e+wFRgk8eYuyll9gvzxIK54Q0TXGxSU6B2TJJnzjqCY4JVcOUPx5IIAAA=="
+  },
+  "carpets-rugs": {
+    "w": 1600,
+    "h": 2000,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwBACdASoYAB4APu1krE4ppaQiKA1RMB2JQBjPiLv4Z/gBDE5Xd0JClZFTlDGAAP7nPr7APtmYS4leyO7HyYJpY/G6hrhbfQDsBTKi6EMFcXe9+Kry1kqu3ELnR3J1bDhDIlDmPkalvs/vBpugAA=="
+  },
+  "customer-service": {
+    "w": 1600,
+    "h": 1200,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAADwBACdASoYABIAPu1orE8ppiQiMBgIATAdiWMAvzgQrcxAlT3yoG01S1AfizRcIAAA/YzDAuPZJ4lleAFaALqWmqF6DVMrelSXA0uOpTjF3fxst/dsf3rrqN6XEKwpcIZwEBaxwQ1RhOolGvIEgAAA"
+  },
+  "delivery-service": {
+    "w": 1600,
+    "h": 1200,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAwBQCdASoYABIAPtlapE2oJSOiN/qoAQAbCWMAuwAbZfp2OuMmW76Iv0czzmwXcLBBQAD+tt74wLdTHnPxXWJgYE7sKi/J2Azh0rtQ14sd0E1ckFGwmeSuSMQ6+RcmreWYLv1JrsaoPf16bug3AAAA"
+  },
+  "electronics": {
+    "w": 1600,
+    "h": 2000,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwBACdASoYAB4APu1qqk8ppiOiMBgIATAdiWcAuDAyb3vH8R22F+s2Tl42bnkcTgAA/tPk0ijb2eWDeZfw/ApPTGPtUEtDtcApszbbbh/+BHb8KILQZJcw3l8sOFj+K9sxhAQ4oIV0WxdbZgYOwDicAAA="
+  },
+  "experience": {
+    "w": 2000,
+    "h": 1500,
+    "widths": [
+      480,
+      828,
+      1280,
+      1920,
+      2000
+    ],
+    "blur": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBQCdASoYABIAPu1uq1GppiOiqAqpMB2JYwDE2BDbwIShZPkfttnOfCwLmULrkoxiOAD+yZIb0wkEOn+aYgcUSKN9nqWYXzAwFnnW2b69ajauB690k5TCKoLoz97FsND0lfsV0vIHkw2NOtCCEwNIAAA="
+  },
+  "furniture": {
+    "w": 1600,
+    "h": 2000,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBQCdASoYAB4APu1qr1CppaQiqAqpMB2JZQCw7DTvow+rWSQnuFIOAkCHPUd4QfcwAP7ehoqIvTM1Kz5/1e1YmY+5q1mXjSNXJ5pn234MNf2jKKs7FoG35vuSdj7bRAA="
+  },
+  "heating-comfort": {
+    "w": 1600,
+    "h": 2000,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAwBQCdASoYAB4APtFaoU2oJaMiN+gBABoJZQC1G5OE5YtDS+oHy+klgbnui1K2zsdAAAD+uReD3dypFoWGdrvQCfx1YJJN7C5/R0K1RrfB2PCIGa3m56ePtxwUfVldKYOyEEd/ZZNAFgsWty5AAA=="
+  },
+  "hero-about": {
+    "w": 2400,
+    "h": 1200,
+    "widths": [
+      480,
+      828,
+      1280,
+      1920,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAwCdASoYAAwAPu1kq04ppaQiMAgBMB2JYwCsACHNIODQEB9qlgAA/LMwOcZ5BhD3CRnfztqOj+rtkpwluE0tRekTn0rjI7B7GAAA"
+  },
+  "hero-careers": {
+    "w": 2400,
+    "h": 1200,
+    "widths": [
+      480,
+      828,
+      1280,
+      1920,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAgCdASoYAAwAA4BaJQBOgCGvGy8FkZBUV+mYgAD+CjPfI6YCZHgZ9kHEV+oV7p3A3ihUAN4G8gBIt1vrZrE1hwqbCKwbtibG//xkAAA="
+  },
+  "hero-collections": {
+    "w": 2400,
+    "h": 1200,
+    "widths": [
+      480,
+      828,
+      1280,
+      1920,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoYAAwAPu1krU6ppaSiMAgBMB2JQBOmUABWpgzbC5kMTMwAAP5bMJPofwWN+vryOEUYBV0NtjmvHupR9yVE2pA1N5ziGGtUQseP5lwAAAA="
+  },
+  "hero-home-mobile": {
+    "w": 1080,
+    "h": 1620,
+    "widths": [
+      480,
+      828,
+      1080
+    ],
+    "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBQCdASoYACQAPuFgok2opiMiNVgMARAcCWMAnTOAgcr5m7pVpaJZqqYeo+cZPkdugAD+zYNg0VsLkl35+kJYnBXg1u/XWLWES40Gf+W7JumctgSec0TyEdEyFUMKpLgyKAcSsCojOVVxp3OCMGEpiFOAEEvr7FQLSV+suXFkA62nafQHvO2fsNI/yUpZuS4AAA=="
+  },
+  "hero-home": {
+    "w": 2400,
+    "h": 1350,
+    "widths": [
+      480,
+      828,
+      1280,
+      1920,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwBACdASoYAA4APu1mqk2ppaQiMAgBMB2JYwCdMoACYeUR3SVv6ZEMBQAA/rndZxqbhvbHB3Sg89kniBMpuYrcrmu1YSSgPPx6N6qrPpdDCHLcU1AAAA=="
+  },
+  "hero-showrooms": {
+    "w": 2400,
+    "h": 1200,
+    "widths": [
+      480,
+      828,
+      1280,
+      1920,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASoYAAwAPu1iqU2ppaOiMAgBMB2JQBOmUAA1nv5Xa+HRBEAAANU84cF0YM2IKdUxtcVYHX4ClOwxKbCfeDIhVztqVZjt0JjYOfKsmMAA"
+  },
+  "hero-story": {
+    "w": 2400,
+    "h": 1200,
+    "widths": [
+      480,
+      828,
+      1280,
+      1920,
+      2400
+    ],
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACwAwCdASoYAAwAPu1orU2ppqSiMAgBMB2JQBOgBEP3PeRxcbtzsAD+5nHeRt1Mu8yOld6d9gmilSLjZMBpV4MkhBxeAAAA"
+  },
+  "home-appliances": {
+    "w": 1600,
+    "h": 2000,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABwBQCdASoYAB4APuleqE2pJSQiN/VYASAdCWUArABFPsYOY/biYoijt0wUANhZwuQJucp4AP7D8RkXzRWIB2kADp12TjvwOJ0xD9oCCcqI6bn2YCMdC6cSsEuA25IEtaKhjNqqRdqkI32bWg3H/sBhnAAAAA=="
+  },
+  "home-decor": {
+    "w": 1600,
+    "h": 2000,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAADQBACdASoYAB4APu1mq06ppaOiKA1RMB2JZQC7ABDazFxTiNpNm8s2NKRIMVhAAAD+sGHiFAFXCZSQOzKLNi+kNaxoRhVzwcDWDfUQMCfeKg+v0ZezOPvMZWAO+TYqxmKIdmjzINiuCQCuvgAAAA=="
+  },
+  "installation-service": {
+    "w": 1600,
+    "h": 1200,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAACQBACdASoYABIAPu1irE2ppaSiMBgMATAdiWUAuwALuNVtYxD9gHU4iOEtMoAA/p71BeN7XLdZ37mqI/NB97NLPb8d/tZkaonJGTXLfjGi5uUUaHn0BX2Y9W0M3nQU7EotvDg31vUbe+YXVtaebw6jETYAAA=="
+  },
+  "kitchen": {
+    "w": 1600,
+    "h": 2000,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABQBQCdASoYAB4APt1WpU2opKOiN/qoARAbiUATpBsQYPLhZy6cvNNmIsh6uRBBMGPM6wAA/nkj776jL05rgnELSgvr1fE0+xlGwpuik1c+MZKpz6zuDZwrDNqt1lrXOSO7M/dk714F+HyQSuaRJa5lphQEbx6UaK9gesXjarIDh6oUfIrFc7LAAAA="
+  },
+  "news-1": {
+    "w": 1600,
+    "h": 1000,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAwCdASoYAA8APu1mq04ppaQiMAgBMB2JYwCxGwAB0RxpV0/Zw00AAP7eiTYHlQRKxxzQqK1SzhQoe9wWW1Dr5gfOQer39+5QAA=="
+  },
+  "news-2": {
+    "w": 1600,
+    "h": 1000,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAACwAwCdASoYAA8APu1iqU2ppaOiMAgBMB2JZAC06BdEVV/Dwhh4KADyZLTweyLz15dHEwmKT5hy9Hrd640T/GRRUYyuOPn4X9pvk8xuL5xeZEwtFt1/9Ne83Y4JTliJoW7h6TwViAkL4AAA"
+  },
+  "news-3": {
+    "w": 1600,
+    "h": 1000,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAwBACdASoYAA8APu1iqU2ppaOiMAgBMB2JYwCdMoACs7TKu4JSM7WvVEgA/XR7zQvH8NB6W7Ohn03f8Xo0QXnaIG9C02HAKwLy8VogCs/9ltvaGCYK7aJWEMeYAA=="
+  },
+  "outdoor-living": {
+    "w": 1600,
+    "h": 2000,
+    "widths": [
+      480,
+      828,
+      1280,
+      1600
+    ],
+    "blur": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAAAwBQCdASoYAB4APu1qqlEppaOiqAqpMB2JQBOmY5BTAWW46jeSuOZsl3ZNoCmvHujqAAD+wR1T5mlyb9nHn513FqqfVFpZUYnG9R92PtQvDxAHTuT7+sQQhWnVyqNtB0XIUO0VI0EdNl565+sImSHEzPrUNkbrAPXRZfmbiGC1tI7Ys2/6A7250l86z/gwl0AAAA=="
+  },
+  "showroom-exterior": {
+    "w": 2000,
+    "h": 1500,
+    "widths": [
+      480,
+      828,
+      1280,
+      1920,
+      2000
+    ],
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAACQBACdASoYABIAPu1mqk8ppaOiKA1RMB2JQBOl65AXCV7XxH9P8sMCosl8JYAA/Fpmkzn+ZQAYTSqUILitS8i1NJV5tNzOib+I2/4J7ztvWhmK2gEkuHQhHilfem1R6tJI3oBBUaBRtrQAAAA="
+  },
+  "showroom-interior": {
+    "w": 2000,
+    "h": 1500,
+    "widths": [
+      480,
+      828,
+      1280,
+      1920,
+      2000
+    ],
+    "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADQBACdASoYABIAPuFep02opSOiMAwBEBwJYwCC5QiueWE19FR1OQvKsjyHWCIE0AD75t5YKH0V57Mi3J3l2Ydnf0d012g6ZB/1fn1vxP1A2FYEtgmPaLSPszxxN9Fnd08lRCm25T33mXiq3cl+cqPm/VSgHin7TcAAAA=="
+  }
+}
